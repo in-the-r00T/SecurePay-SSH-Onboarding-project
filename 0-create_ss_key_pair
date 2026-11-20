@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# This script generates a 4096-bit rsa ssh key pair named "school" with a passphrase/password <hidden>.
+# My note: Use man ssh to learn about ssh and its usage. The man page should have a guide to generating ssh keys. Use external source like Ubuntu Wiki and SSH Academy as extra resources.
+
+ssh-keygen -t rsa -b 4096 -f school
+
+# Note: Adding the -N <passphrase> inline exposes the keys' password via bash history hence the ommision. The terminal should prompt for the passphrase when the script runs.
+
