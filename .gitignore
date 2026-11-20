@@ -1,0 +1,5 @@
+# Ignore everything inside keys/
+keys/*
+
+# Except public SSH keys
+!keys/*.pub
