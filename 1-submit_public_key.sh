@@ -28,4 +28,5 @@ printf '\n'
 # Used man bash to find how I can evaluate conditions in bash. Founf the if command with the [[expression]] . 
 # Also discovered echo is not as effective as printf bash command when printing to standard output especially the line character to neatly separate lines of thext.
 # The >&2 command tells the shell to redirect all errors to stderr(standard error). 
+# To test if the error handling works, temporarily renamed the school.pub key
 
