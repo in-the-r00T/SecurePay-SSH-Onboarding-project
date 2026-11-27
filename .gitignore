@@ -1,5 +1,4 @@
 # Ignore everything inside keys/
-gitignore
 keys/*
 school
 # Except public SSH keys
